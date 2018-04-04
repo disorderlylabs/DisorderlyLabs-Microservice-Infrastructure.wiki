@@ -4,6 +4,9 @@ A Wiki page created to go through setup on AWS and other configurations
 
 # Setup on AWS
 
+## Create your key-pair
+You need a key-pair under your account to authenticate your access to EC2 machines. More details on creating a key-pair is available [here](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html). 
+
 ## Installing MYSQL server
 
 1. SSH into the EC2 instance
